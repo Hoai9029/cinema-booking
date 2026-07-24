@@ -5,7 +5,7 @@ class AppTheme {
   static ThemeData dark = ThemeData(
     scaffoldBackgroundColor: AppColors.background,
     primaryColor: AppColors.primary,
-    fontFamily: 'Poppins', // font đã khai báo ở pubspec
+    fontFamily: 'Roboto',
     brightness: Brightness.dark,
     useMaterial3: true,
   );
